@@ -38,6 +38,10 @@ Earlier combat testing included 224 stat fixtures, 252 ordered non-self matchups
 
 A historical test-record correction matters: item 5E is **Wind Rune**, and item 62 is **Sky Rune**. The older controller-driven transfer test using 5E establishes Wind transfer. Corrected native Sky tests use 62. No natural Sky quest completion is inferred from the mislabeled test.
 
+## Additional gameplay checks
+
+The final standalone build also received seven complete rival-identity fixtures, Gariso and its transition to Pharano, a Valsu/Monmo item-route test, and a Gorsia victory continued into the credits. These checkpoint-assisted checks are documented in [CAMPAIGN_CHECKS.md](CAMPAIGN_CHECKS.md). They do not establish a continuous natural campaign.
+
 ## What is not claimed
 
 - A complete natural campaign playthrough

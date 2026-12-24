@@ -153,3 +153,18 @@ The GameFAQs 7th Saga community and ROMhacking.net, RomHack Plaza and
 Romhack.ing for preserving research, tools, hacks and documentation
 
 Sevenfold Balance is a separate patch with its own balance decisions
+
+ADDITIONAL GAMEPLAY CHECKS AND HELP
+-----------------------------------
+Final standalone v1.1 checks include victories, XP awards and overworld
+returns against all seven rival identities, a Valsu/Monmo Fire Bottle route,
+Gariso and the transition into the past, and Gorsia through the credits.
+These use declared test encounters or imported checkpoints. They are not
+a continuous new-game-to-ending campaign or every story branch.
+
+Player guide, complaint coverage and complete test boundaries:
+https://github.com/RetchERez/7th_Saga_Sevenfold_Balance_v1_0
+
+The original encounter system, story, rune-theft recovery and other
+original mechanics remain. This is not a claim to fix every complaint
+or every exploit in the original game.

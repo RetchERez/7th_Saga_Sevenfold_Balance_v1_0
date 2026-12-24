@@ -80,6 +80,8 @@ The four results below are from the earlier balance build; final-build checks ar
 
 These were **constructed complete battle tests** using legal stage gear and declared supplies, with no mid-fight stat, inventory or RNG edits. They demonstrate viable tested strategies. They do not establish a universal win rate or a full natural campaign playthrough. The Kamil fixture remained resource-intensive.
 
+Fresh final-build encounters against **all seven rival identities** also reached victory, XP award and overworld return. Gariso, a Valsu/Monmo item route, and Gorsia through the credits received additional checkpoint-assisted checks. [Gameplay evidence](docs/CAMPAIGN_CHECKS.md).
+
 The four reported scenarios above are covered. This is not a claim that every possible community complaint or campaign state has been resolved. See [test scope and limitations](docs/VALIDATION.md).
 
 ## Choose your apprentice
@@ -131,7 +133,11 @@ These are starting ROM-table values before equipment or seeds, not a prediction 
 
 **Can I keep my old save?** Back it up first. Save-file compatibility was not separately certified. The update does not promise to rebuild stats already gained on an existing save.
 
-**Has the entire campaign been played through?** No. Testing includes constructed live battles, targeted native routines, patch-priority checks and level-up checks. The exact coverage is documented separately.
+**Has the entire campaign been played through?** Checkpoint-assisted testing now reaches the ending and credits, with complete final-build victories against all seven rival identities. A continuous new-game-to-ending campaign and every story branch have not been run. [Exact coverage](docs/CAMPAIGN_CHECKS.md).
+
+## Help and feedback
+
+[Player guide](docs/PLAYER_GUIDE.md) | [Complaint coverage chart](docs/COMPLAINTS.md) | [Additional gameplay checks](docs/CAMPAIGN_CHECKS.md)
 
 ## Credits
 

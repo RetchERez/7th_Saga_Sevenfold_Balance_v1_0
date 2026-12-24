@@ -16,3 +16,11 @@ This is a full clean-base IPS, not a patch to apply over v1.0. The original v1.0
 ## v1.0
 
 Original Sevenfold Balance release: apprentice roles and stats, spell progression and costs, equipment, rewards, experience pacing, deterministic seeds and rival fairness changes.
+
+## Additional release verification
+
+- Final-build victories, XP awards and overworld returns against all seven rival identities
+- Checkpoint-assisted Gariso and Gorsia victories, past-world transition and credits
+- Valsu/Monmo Fire Bottle route checked
+- Player guide, complaint coverage chart and explicit campaign-test boundaries added
+- IPS bytes remain unchanged from the tested v1.1 balance build
